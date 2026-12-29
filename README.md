@@ -5,6 +5,8 @@ Teleprompter para leer un guion mientras grabas vídeo: velocidad en palabras po
 - **Usarla en el navegador:** https://eljohntones.github.io/teleprompter/ (en Chrome, menú ⋮ › Instalar aplicación).
 - **APK para Android:** https://github.com/eljohntones/teleprompter/releases/latest
 
+**Micrófono externo:** conéctalo y elígelo en «Micrófono para grabar»; «Probar micrófono» muestra si llega sonido. El sonido se graba sin cancelación de eco, porque con ella Android suele usar el micrófono del móvil.
+
 Los guiones se guardan solo en el móvil de cada persona; no se envían a ningún sitio.
 
 ## Estructura
