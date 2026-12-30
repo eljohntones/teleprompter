@@ -7,6 +7,8 @@ Teleprompter para leer un guion mientras grabas vídeo: velocidad en palabras po
 
 **Micrófono externo:** conéctalo y elígelo en «Micrófono para grabar»; «Probar micrófono» muestra si llega sonido. El sonido se graba sin cancelación de eco, porque con ella Android suele usar el micrófono del móvil.
 
+**Volumen:** un nivelador (`NIVELADOR`, en un AudioWorklet) mide la voz, la lleva a unos −15 LUFS y limita los picos mientras se graba. Se puede desactivar o ajustar con «Volumen de grabación». Si no arranca, se graba el sonido directo.
+
 Los guiones se guardan solo en el móvil de cada persona; no se envían a ningún sitio.
 
 ## Estructura

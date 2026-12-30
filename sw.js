@@ -1,6 +1,6 @@
 // Service worker del teleprompter: permite abrir la app sin conexión.
 // Al cambiar cualquier archivo de la app, sube VERSION para forzar la actualización.
-const VERSION = 'tp-2';
+const VERSION = 'tp-3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const FONTS = /^https:\/\/fonts\.(googleapis|gstatic)\.com\//;
 
